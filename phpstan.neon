@@ -1,0 +1,12 @@
+parameters:
+
+    paths:
+        - src/
+
+    level: 7
+
+    # This package is self-contained by design: it depends only on illuminate
+    # contracts/http/support and psr/log, never on App\. Analysing it in
+    # isolation therefore works, unlike the coreshop-* packages which need the
+    # host autoloader.
+    treatPhpDocTypesAsCertain: false
